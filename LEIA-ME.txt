@@ -1,0 +1,7 @@
+DCS Denuncio Car Service - como usar
+1. Abra index.html no navegador (sem instalar nada).
+2. WhatsApp: edite js/config.js e preencha "whatsapp" (ex.: 5511999999999).
+3. Produtos: edite js/products.js (adicionar, alterar preço, descrição, estoque, excluir). Fotos em images/produtos/.
+4. Fotos do site (adicione com estes nomes em images/): hero.svg (capa), turbo.svg, injecao.svg, abs.svg, airbag.svg, diagnostico.svg, importados.svg.
+   As imagens atuais são ilustrações demonstrativas (.svg); troque por fotos reais mantendo os nomes (ou ajuste os caminhos).
+5. Horários do agendamento: js/config.js (horaInicio e horaFim).
